@@ -1,13 +1,13 @@
 /**
- * Metadata de la presentación "El Lugar de Llegar a Ser" — Tomo V de la
- * Colección MILC (el tomo de cierre), compuesta desde la versión 2.0 del libro
- * (octubre de 2026). Las citas son literales del libro; el generador vive en
- * CEREBRO (taller/presentaciones-milc-v2-2026-10-27/).
+ * Metadata de la presentación "El Lugar de Llegar a Ser" (Tomo V de la Colección MILC),
+ * de elaboración propia y compuesta desde la versión 2.1 del libro.
+ * Las citas son literales del libro; el generador vive en CEREBRO
+ * (taller/presentaciones-milc-2026-12-23/).
  *
- * Las slides viven en `public/presentaciones/el-lugar-de-llegar-a-ser/slide-NN.webp`
+ * Las diapositivas viven en `public/presentaciones/el-lugar-de-llegar-a-ser/slide-NN.webp`
  * (12 imágenes, 1920×1080), junto al PDF descargable.
  *
- * Cada entrada describe el slide para:
+ * Cada entrada describe la diapositiva para:
  *  - Alt text accesible (lectores de pantalla)
  *  - Tooltip y caption visibles
  *  - Schema.org PresentationDigitalDocument
@@ -17,7 +17,7 @@ import type { SlideMilc } from './presentacionMilc';
 export const presentacionElLugar = {
   titulo: 'El Lugar de Llegar a Ser',
   subtitulo:
-    'El espacio pedagógico como agente de la formación · Presentación del Tomo V de la Colección MILC, versión 2.0',
+    'El espacio pedagógico como agente de la formación · Presentación del Tomo V de la Colección MILC, versión 2.1',
   autor: 'PhD. Alvaro Cardenas Orozco',
   institucion: 'I.E. Sor María Juliana · Cartago, Valle del Cauca',
   fecha: '2026',
@@ -32,7 +32,7 @@ export const slidesElLugar: readonly SlideMilc[] = [
     numero: 1,
     titulo: 'El Lugar de Llegar a Ser',
     descripcion:
-      'Portada del Tomo V de la Colección MILC, El Lugar de Llegar a Ser, en su versión 2.0, edición revisada de octubre de 2026. Es el tomo que cierra la colección y pregunta por el espacio: ¿dónde puedo llegar a ser? Su autor es el Dr. Alvaro Cardenas Orozco, de la I.E. Sor María Juliana (Cartago, Valle del Cauca), y la obra circula en acceso abierto con licencia CC BY-SA 4.0.',
+      'Portada del Tomo V de la Colección MILC, El Lugar de Llegar a Ser, en su versión 2.1, edición revisada de octubre de 2026. Es el tomo que cierra la colección y pregunta por el espacio: ¿dónde puedo llegar a ser? Su autor es el Dr. Alvaro Cardenas Orozco, de la I.E. Sor María Juliana (Cartago, Valle del Cauca), y la obra circula en acceso abierto con licencia CC BY-SA 4.0.',
   },
   {
     numero: 2,
@@ -62,7 +62,7 @@ export const slidesElLugar: readonly SlideMilc[] = [
     numero: 6,
     titulo: 'Lo que alguien diseñó, alguien puede rediseñarlo',
     descripcion:
-      'Capítulo 2, El espacio es un artefacto: el aula no es un hecho de la naturaleza, sino un objeto fabricado, y su disposición es una decisión pedagógica. La Ventana del Grupo Ecosistemas Digitales (2024) muestra un salón común convertido en laboratorio de sensores y prototipos. El libro acota que esa experiencia contó con equipos, tiempo y acompañamiento, y que «el cambio no puede atribuirse solo a mover las mesas».',
+      'Pintura de un laboratorio escolar con mesas en filas (archivo ConectaTE, arte con IA); no retrata la experiencia de 2024. Según el capítulo 2, el aula es un objeto fabricado y su disposición, una decisión pedagógica. En la Ventana del Grupo Ecosistemas Digitales (2024), un salón común se volvió laboratorio de sensores y prototipos. Contó con equipos, tiempo y acompañamiento: «el cambio no puede atribuirse solo a mover las mesas».',
   },
   {
     numero: 7,
@@ -74,7 +74,7 @@ export const slidesElLugar: readonly SlideMilc[] = [
     numero: 8,
     titulo: 'El espacio no se pide: se funda',
     descripcion:
-      'Los cuatro capítulos de la Parte II: fundar donde no había nada, dar identidad (CIR Sormatronik, el semillero de robótica nacido en 2015 que el autor dirige desde 2016), nacer en la adversidad (Betelgeuse, creado durante la pandemia) y abrir el ágora. El ágora completa la fundación, porque «un semillero sin ágora forma para saber, pero no para responder por lo que se sabe».',
+      'Pintura de un robot sobre la mesa de un laboratorio (prototipo de CosmoTEC, interpretación con IA). La Parte II va de fundar a abrir el ágora. El semillero de robótica nació en 2015; el autor lo dirige desde 2016, cuando tomó el nombre de CIR Sormatronik. Betelgeuse nació en la pandemia. En 2024 ambos se unieron en ConectaTE. «un semillero sin ágora forma para saber, pero no para responder por lo que se sabe».',
   },
   {
     numero: 9,
@@ -100,4 +100,4 @@ export const slidesElLugar: readonly SlideMilc[] = [
     descripcion:
       'Cierre del Tomo V y de la Colección MILC. Después de la atención, el origen, el método y la herramienta, queda la soberanía sobre el lugar, que es también un asunto de justicia. El libro termina así: «Porque nadie llega a ser en un lugar cualquiera. Y ese lugar, el que sí lo permite, no lo espera el maestro: lo funda.»',
   },
-] as const;
+];

@@ -1,12 +1,13 @@
 /**
- * Metadata de la presentación "Pedagogía de la Querencia" — Tomo II de la
- * Colección MILC, generada con NotebookLM y curada por el Dr. Alvaro
- * Cardenas Orozco.
+ * Metadata de la presentación "Pedagogía de la Querencia" (Tomo II de la Colección MILC),
+ * de elaboración propia y compuesta desde la versión 2.5 del libro.
+ * Las citas son literales del libro; el generador vive en CEREBRO
+ * (taller/presentaciones-milc-2026-12-23/).
  *
- * Las slides viven en `public/presentaciones/querencia/slide-NN.webp`
+ * Las diapositivas viven en `public/presentaciones/querencia/slide-NN.webp`
  * (15 imágenes, 1920×1080), junto al PDF descargable.
  *
- * Cada entrada describe el slide para:
+ * Cada entrada describe la diapositiva para:
  *  - Alt text accesible (lectores de pantalla)
  *  - Tooltip y caption visibles
  *  - Schema.org PresentationDigitalDocument
@@ -16,7 +17,7 @@ import type { SlideMilc } from './presentacionMilc';
 export const presentacionQuerencia = {
   titulo: 'Pedagogía de la Querencia',
   subtitulo:
-    'Reconstruir el aula para arraigar al estudiante en su territorio, su historia y sus saberes ancestrales · Presentación del Tomo II de la Colección MILC',
+    'Educar para conocer el territorio, dialogar con sus saberes y construir vínculos en libertad · Presentación del Tomo II de la Colección MILC, versión 2.5',
   autor: 'PhD. Alvaro Cardenas Orozco',
   institucion: 'I.E. Sor María Juliana · Cartago, Valle del Cauca',
   fecha: '2026',
@@ -31,90 +32,90 @@ export const slidesQuerencia: readonly SlideMilc[] = [
     numero: 1,
     titulo: 'Pedagogía de la Querencia',
     descripcion:
-      'Portada. Ensayo pedagógico situado: reconstruir el aula desde la filosofía de la liberación para arraigar al estudiante en su territorio, su historia y sus saberes ancestrales. Dr. Alvaro Cardenas Orozco · I.E. Sor María Juliana. «Porque ningún niño debería avergonzarse de su lugar».',
+      'Portada del Tomo II de la Colección MILC, Pedagogía de la Querencia, versión 2.5. Es el tomo del nosotros y responde a la pregunta «¿desde dónde?». Su autor es el Dr. Alvaro Cardenas Orozco, de la I.E. Sor María Juliana (Cartago, Valle del Cauca), y la obra circula en acceso abierto con licencia CC BY-SA 4.0.',
   },
   {
     numero: 2,
-    titulo: 'La pregunta incómoda',
+    titulo: 'La pregunta que dio origen al libro',
     descripcion:
-      'El aula moderna promete dar alas… pero en la práctica corta raíces. ¿Por qué formamos estudiantes que aprenden a irse? No a viajar (que es hermoso), sino a irse en el sentido más triste: despreciar lo propio, avergonzarse del acento y creer que para valer hay que dejar de ser de aquí.',
+      'La introducción parte de una pregunta que persiguió al autor durante años en el aula. El Tomo I se ocupó del yo que atiende; este pasa al nosotros que pertenece. La querencia es el vínculo afectivo y de pertenencia con un lugar, y el libro le pone un límite claro: «no se califica cuánto ama alguien su tierra ni si decide quedarse».',
   },
   {
     numero: 3,
-    titulo: 'La Totalidad que educa',
+    titulo: 'Una escuela que se cree el mundo entero',
     descripcion:
-      'El encubrimiento del Otro y del lugar. Lo Mismo (el currículo como una Totalidad: conocimiento «universal», completo y cerrado) frente a lo Exterior (el saber local, que no se refuta: simplemente se declara inexistente). «La Totalidad se cierra sobre sí misma… y expulsa hacia un afuera invisible todo lo que no cabe en sus categorías» (Enrique Dussel).',
+      'Capítulos 1 a 3: tres maneras de nombrar una escuela que enseña de espaldas al lugar. El libro no culpa a los maestros, sino a una estructura heredada, y tampoco propone renunciar a la ciencia. Deja además una salida: «ninguna Totalidad es perfecta». Por esa grieta entra la exterioridad, es decir, la pregunta, el saber y el problema que el programa no había previsto.',
   },
   {
     numero: 4,
-    titulo: 'La Hybris del Punto Cero',
+    titulo: 'Tres heridas y tres caminos de respuesta',
     descripcion:
-      'La arquitectura invisible de la colonialidad del saber (Santiago Castro-Gómez). El centro produce teoría «universal» y sin domicilio; la periferia consume o provee datos, y el saber local se degrada a «creencia», «folclor» o «cultura popular» (epistemicidio). Quien oculta su lugar de enunciación parece hablar por todos.',
+      'Síntesis de los capítulos 4 a 6, a partir de la tabla 6.1. Cada fila va de la herida a la posibilidad pedagógica. Las respuestas dejan huellas que se pueden observar (una explicación con fuentes, un mapa, voces representadas sin humillar), pero el libro advierte que «no diagnostican al estudiante ni prueban una reparación afectiva».',
   },
   {
     numero: 5,
-    titulo: 'La escuela como un «No-Lugar»',
+    titulo: 'Lo que no se nombra se vuelve paisaje',
     descripcion:
-      'Aprender en tránsito permanente. El Espacio Abstracto (un sitio de paso cuyo éxito se mide por la velocidad con que se sale: universidad, capital, futuro) frente al Lugar Invisible (el territorio sin historia ni significado, un telón de fondo por el que se transita sin mirar, Yi-Fu Tuan). «Una escuela que solo enseña a partir gradúa a sus hijos de extranjeros en su propia tierra».',
+      'Pintura del Parque La Isleta, en Cartago: un sendero, el puente peatonal de escalones y varios árboles de troncos encalados bajo una luz dorada. Es una interpretación pictórica de una fotografía de 2015, elaborada con inteligencia artificial, y no documenta el estado actual del parque. El capítulo 5 la usa para distinguir entre atravesar un espacio y reconocer un lugar.',
   },
   {
     numero: 6,
-    titulo: 'Las tres caras del desarraigo',
+    titulo: 'Nombrar 1492 ya es tomar partido',
     descripcion:
-      'Las heridas que deja una escuela cuando enseña a mirar lo propio con ojos prestados: 1) epistémica (pérdida de la confianza en el propio saber), 2) territorial (desconexión afectiva con el paisaje y la comunidad) y 3) identitaria (la vergüenza del origen y el deseo de ser otro).',
+      'Capítulos 7 a 9: descentrar el relato escolar sin invertir el desprecio ni negar los aportes europeos. Dos Ventanas al Aula lo muestran en Tecnología: en noveno se discutía el nombre del 12 de octubre y en octavo se preguntaba «¿de quién es el acueducto?», que lleva al sistema hidráulico zenú del San Jorge y el Sinú, anterior a la llegada de las carabelas.',
   },
   {
     numero: 7,
-    titulo: 'Herida 1 · Desarraigo epistémico',
+    titulo: 'Cartago también tiene una historia por investigar',
     descripcion:
-      'El estudiante partido en dos mundos que no se hablan: el lenguaje de la casa (afectivo, concreto, situado, que la escuela trata como «incorrecto») y el lenguaje de la escuela (abstracto, prestigioso, el único que abre puertas oficiales). La doble conciencia: no pierde el saber de su tierra, pierde la confianza en él, y aprende a medirse con la cinta de un mundo que lo mira con condescendencia.',
+      'Pintura del patio de la Casa del Virrey, en Cartago, con sus columnas blancas, sus balcones de madera y su techo de teja. Es una interpretación pictórica de una fotografía de 2016, elaborada con inteligencia artificial, y no documenta el estado actual del lugar. Sirve para abrir preguntas sobre la historia de la ciudad que necesitan documentos y testimonios contrastados.',
   },
   {
     numero: 8,
-    titulo: 'Herida 2 · Desarraigo territorial',
+    titulo: 'La clase empieza en la palabra del Otro',
     descripcion:
-      'Conocer el mapa del mundo, pero ignorar la propia cuadra. El Espacio Abstracto (pensar el mundo «desde arriba»: distancias, coordenadas, ecosistemas lejanos) frente al Lugar Concreto (ignorar el nombre del árbol del colegio, el río del barrio o la historia de la calle). «No se puede amar lo que no se ha tocado, y no se cuida lo que no se ama».',
+      'Capítulos 11 y 12. El ritmo de cuatro pasos es elaboración del MILC, inspirada en el momento analéctico de Dussel; no es un procedimiento formulado por el filósofo. La palabra que abre la clase puede venir del estudiante, del territorio o de un sabedor. El maestro conserva su autoridad y enseña los contenidos: «el temario no se elimina, se reordena».',
   },
   {
     numero: 9,
-    titulo: 'Herida 3 · Desarraigo identitario',
+    titulo: 'La querencia se cultiva, no se decreta',
     descripcion:
-      'La vergüenza del origen y la pérdida del «nosotros». La identidad se forma dialógicamente (nos volvemos quienes los otros nos dicen que somos); la máscara blanca (Frantz Fanon): si el espejo escolar te devuelve durante once años la imagen de que tu mundo es «atraso», terminas editando quién eres. El despojo final: cambiar el acento, ocultar el oficio de los padres o inventar otro origen.',
+      'Cuatro condiciones educativas alrededor de una relación informada y libre con el lugar (figura 13.1). Ninguna garantiza el cariño: «Las capacidades se enseñan y se evalúan; el afecto se conversa libremente.» En la Ventana «Amar desde lejos», Luisa vivió casi diez meses de intercambio en Brasil y su amor por sus raíces se hizo más hondo. El libro aclara que es una manera de vivir la querencia, no la única.',
   },
   {
     numero: 10,
-    titulo: 'El punto de inflexión: la grieta',
+    titulo: 'Dialogar de igual a igual no es creerlo todo',
     descripcion:
-      'Ninguna Totalidad es perfecta. La Exterioridad irrumpe (la pregunta que no estaba en la guía, el saber de la casa que contradice el libro, el problema del barrio que ningún estándar contempla). La analéctica (Dussel): partir desde afuera y dejarse transformar por la palabra del Otro. No cerrar la puerta: tratar esa interrupción no como un estorbo, sino como el comienzo mismo de la clase.',
+      'Capítulos 14 y 16: la ecología de saberes de Santos llevada al aula, sin rechazar la ciencia ni idealizar lo ancestral. En ConectaTE, las 180 guías de Tecnología abren con un saber ancestral, siguen con el contemporáneo y cierran con una pregunta puente. Al 9 de septiembre de 2026, 66 anclaban ese inicio en una práctica documentada; las demás seguían en revisión.',
   },
   {
     numero: 11,
-    titulo: 'El cambio de paradigma',
+    titulo: 'Cuatro herramientas para un aula situada',
     descripcion:
-      'De la educación bancaria al arraigo territorial. Escuela de la Totalidad frente a Pedagogía de la Querencia en cuatro dimensiones: origen del saber (el Punto Cero vs. la pregunta del territorio), visión del estudiante (receptáculo vacío vs. sujeto con saberes legítimos), relación con el entorno (telón de fondo vs. laboratorio y archivo) y objetivo final («salir adelante» vs. habitar y transformar con alas y raíces).',
+      'Capítulos 15 a 18. El manual admite un mínimo viable: empezar dentro del aula, con un mapa dibujado de memoria o una pregunta sobre el nombre de una calle. Las salidas, entrevistas y publicaciones piden preparación y autorizaciones. Para durar, el programa necesita formación docente, tiempo, respaldo directivo y una comunidad dispuesta a participar.',
   },
   {
     numero: 12,
-    titulo: 'La ecología de saberes',
+    titulo: 'Los cinco momentos del MILC, arraigados en el lugar',
     descripcion:
-      'El tratado de paz epistémico (Boaventura de Sousa Santos). Ciencia escolar (medición, sensores, rigor, datos) + saber situado (memoria de las inundaciones, calendario agrícola, observación del abuelo). No es rechazar la ciencia ni romantizar la pobreza: es diálogo exigente. El sensor mide lo que la abuela intuye; la abuela orienta lo que el sensor mide. Ningún saber aniquila al otro.',
+      'Capítulo 17: el ciclo de investigación del MILC plantado en el territorio. Los momentos pueden retomarse, y el portafolio guarda preguntas, decisiones y errores. Se evalúan siete criterios (pregunta, rigor, obra, revisión, devolución, proceso y autoría), con una regla: «no se inventa un impacto para completar la rúbrica».',
   },
   {
     numero: 13,
-    titulo: 'Praxis: el aula situada',
+    titulo: 'Investigar desde Cartago ya ocurre',
     descripcion:
-      'Casos reales de Cartago (Investigación MILC). Proyecto Betelgeuse (astronomía): 16 estudiantes certificados en búsqueda de asteroides que no consumen ciencia extranjera, la producen. Proyecto EcoTIC (agua): sensores para medir el agua del propio territorio. Revista CosmoTEC (autoría): los estudiantes publican sus artículos científicos y pasan de receptáculos pasivos a autores de su propio saber.',
+      'Cuatro de las 36 Ventanas al Aula: la búsqueda de asteroides con la IASC, Estudiando las inundaciones (CIR Sormatronik), el traductor de lengua embera de dos estudiantes de séptimo y HandSpeak, que en 2026 lleva María (noveno) y reconoce el alfabeto manual y seis señas de cortesía. El libro aclara que estos relatos «Ilustran prácticas situadas; no constituyen por sí solos una evaluación de eficacia.»',
   },
   {
     numero: 14,
-    titulo: 'El ciclo de reterritorialización',
+    titulo: 'Una red de escuelas se federa, no se replica',
     descripcion:
-      'Cómo volver a anclar el aprendizaje en el lugar, en flujo constante: 1) cartografiar el lugar (salir del aula: el territorio se vuelve texto y laboratorio, mapear aguas, riesgos, oficios y memoria), 2) el aula como ágora (dejar entrar a los sabedores de la comunidad: el agricultor, la partera, el líder comunal) y 3) investigación situada (proyectos que resuelven problemas reales, como el sistema de riego autónomo Sormatronik).',
+      'Capítulos 19 y 20: aprender entre territorios sin volverse copia. La red se mide por lo que cambia en cada lugar, no por el número de nodos. Hay antecedentes reales, como el encuentro de siete semilleros STEAM en 2024, y una cautela expresa: «Este libro no documenta todavía un nodo abierto con el ciclo completo; documenta gestos que lo anuncian.»',
   },
   {
     numero: 15,
-    titulo: 'Alas y raíces',
+    titulo: 'Alas y raíces, las dos a la vez',
     descripcion:
-      'Formar querencia no es atar a nadie a la fuerza: es dar a cada estudiante un suelo firme. Quien se vaya lo hará llevándose su lugar consigo; quien se quede lo hará por elección y no por derrota. «Si mañana todos tus estudiantes tuvieran la oportunidad de irse lejos… ¿les ha dado tu escuela alguna razón para querer volver?».',
+      'Cierre del Tomo II. Conocer lo cercano y abrir horizontes pueden acompañarse: unas personas regresarán, otras harán su hogar en otra parte y otras sostendrán vínculos desde lejos. La educación ofrece recursos para esas decisiones, sin elegir por quien aprende. El propósito queda dicho en la conclusión: «que ningún niño tenga que despreciar su origen para ser reconocido».',
   },
 ];

@@ -1,13 +1,13 @@
 /**
- * Metadata de la presentación "El niño que sueña ciencia" — Tomo III de la
- * Colección MILC, compuesta desde la versión 2.0 del libro (octubre de 2026).
+ * Metadata de la presentación "El Niño que Sueña Ciencia" (Tomo III de la Colección MILC),
+ * de elaboración propia y compuesta desde la versión 2.1 del libro.
  * Las citas son literales del libro; el generador vive en CEREBRO
- * (taller/presentaciones-milc-v2-2026-10-27/).
+ * (taller/presentaciones-milc-2026-12-23/).
  *
- * Las slides viven en `public/presentaciones/el-nino-que-suena-ciencia/slide-NN.webp`
+ * Las diapositivas viven en `public/presentaciones/el-nino-que-suena-ciencia/slide-NN.webp`
  * (15 imágenes, 1920×1080), junto al PDF descargable.
  *
- * Cada entrada describe el slide para:
+ * Cada entrada describe la diapositiva para:
  *  - Alt text accesible (lectores de pantalla)
  *  - Tooltip y caption visibles
  *  - Schema.org PresentationDigitalDocument
@@ -15,9 +15,9 @@
 import type { SlideMilc } from './presentacionMilc';
 
 export const presentacionElNino = {
-  titulo: 'El niño que sueña ciencia',
+  titulo: 'El Niño que Sueña Ciencia',
   subtitulo:
-    'La curiosidad es natural; la escuela debe darle método al sueño (sin apagarlo) · Presentación del Tomo III de la Colección MILC, versión 2.0',
+    'La curiosidad es natural; la escuela debe darle método al sueño (sin apagarlo) · Presentación del Tomo III de la Colección MILC, versión 2.1',
   autor: 'PhD. Alvaro Cardenas Orozco',
   institucion: 'I.E. Sor María Juliana · Cartago, Valle del Cauca',
   fecha: '2026',
@@ -32,7 +32,7 @@ export const slidesElNino: readonly SlideMilc[] = [
     numero: 1,
     titulo: 'El Niño que Sueña Ciencia',
     descripcion:
-      'Portada del Tomo III de la Colección MILC, El Niño que Sueña Ciencia, del Dr. Alvaro Cardenas Orozco (versión 2.0, edición revisada, octubre de 2026). Subtítulo: «La curiosidad es natural; la escuela debe darle método al sueño (sin apagarlo).» Sello Sor María Juliana Ediciones e Institución Educativa Sor María Juliana (Cartago, Valle del Cauca); acceso abierto con licencia CC BY-SA 4.0 y DOI de concepto 10.5281/zenodo.21360910.',
+      'Portada del Tomo III de la Colección MILC, El Niño que Sueña Ciencia, del Dr. Alvaro Cardenas Orozco (versión 2.1, edición revisada, octubre de 2026). Subtítulo: «La curiosidad es natural; la escuela debe darle método al sueño (sin apagarlo).» Sello Sor María Juliana Ediciones e Institución Educativa Sor María Juliana (Cartago, Valle del Cauca); acceso abierto con licencia CC BY-SA 4.0 y DOI de concepto 10.5281/zenodo.21360910.',
   },
   {
     numero: 2,
@@ -44,7 +44,7 @@ export const slidesElNino: readonly SlideMilc[] = [
     numero: 3,
     titulo: 'Preguntar, explorar y desarmar',
     descripcion:
-      'Antes de leer o escribir, el niño ya investiga con «las tres herramientas más antiguas del oficio: preguntar, explorar y desarmar». Para el libro, la diferencia entre ese niño y un científico no es de naturaleza, sino de método. También advierte que explorar un charco puede ser a la vez jugar y observar, y que convertir esa observación en evidencia requiere acompañamiento.',
+      'Pintura del libro: manos sobre una mesa de madera, entre piezas sueltas y la caja de un kit de robótica. Es una interpretación pictórica de una fotografía de ConectaTE. Antes de leer o escribir, el niño ya investiga con «las tres herramientas más antiguas del oficio: preguntar, explorar y desarmar». Convertir esa exploración en evidencia requiere acompañamiento.',
   },
   {
     numero: 4,
@@ -98,13 +98,13 @@ export const slidesElNino: readonly SlideMilc[] = [
     numero: 12,
     titulo: 'Defender lo propio y volverse autor',
     descripcion:
-      'En la Feria de Energía de Pereira, la participación creció desde 2023 (un cuarto y un quinto puesto) hasta cuarenta y ocho proyectos de sexto a once en 2025, y el libro recuerda que «la ciencia no es tener razón, sino estar dispuesto a corregirse en público». En publicaciones, del semillero de astronomía salió ¿Qué vemos en el cielo? Astronomía para jóvenes curiosos, de León (2023), y la institución publicó los volúmenes 1 y 2 de la revista CosmoTEC (2023 y 2024), con artículos de estudiantes y docentes. La regla es «publicar poco y verdadero antes que mucho y falso».',
+      'Pintura del libro: el cartel de HopeLine Connect, segundo puesto en la Feria de Energía de Pereira, junto a su trofeo. Es una interpretación pictórica de una fotografía aportada por el autor. En esa feria, la participación creció desde 2023 (un cuarto y un quinto puesto) hasta cuarenta y ocho proyectos de sexto a once en 2025. En publicaciones, la regla es «publicar poco y verdadero antes que mucho y falso».',
   },
   {
     numero: 13,
     titulo: 'Instrumentos del oficio',
     descripcion:
-      'El Cuaderno del Ciclo del Asombro reúne los diecisiete protocolos del libro, ordenados por el momento del ciclo en que sirven, y el Atlas de Arenas reúne las puertas reales para salir al mundo, con condiciones que se confirman cada año en la fuente oficial. No se usan todos a la vez: se toma el que la tarea pide, y casi todos son gratuitos o de bajo costo. La bitácora del asombro, la primera, «no mide lo que el estudiante sabe, mide lo que quiere saber»; la prueba de cualquier instrumento es si el estudiante llega más lejos con él que sin él.',
+      'Pintura del libro: unas manos ajustan un mando con una placa electrónica sobre una mesa de madera. El Cuaderno del Ciclo del Asombro reúne los diecisiete instrumentos del libro, ordenados por el momento en que sirven. No se usan todos a la vez: se toma el que la tarea pide, y casi todos son gratuitos o de bajo costo. El Atlas de Arenas reúne las puertas reales para salir al mundo.',
   },
   {
     numero: 14,

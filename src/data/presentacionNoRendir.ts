@@ -1,12 +1,13 @@
 /**
- * Metadata de la presentación "No rendir la mirada" — Tomo IV de la
- * Colección MILC, generada con NotebookLM y curada por el Dr. Alvaro
- * Cardenas Orozco.
+ * Metadata de la presentación "No Rendir la Mirada" (Tomo IV de la Colección MILC),
+ * de elaboración propia y compuesta desde la versión 2.0 del libro.
+ * Las citas son literales del libro; el generador vive en CEREBRO
+ * (taller/presentaciones-milc-2026-12-23/).
  *
- * Las slides viven en `public/presentaciones/no-rendir-la-mirada/slide-NN.webp`
+ * Las diapositivas viven en `public/presentaciones/no-rendir-la-mirada/slide-NN.webp`
  * (12 imágenes, 1920×1080), junto al PDF descargable.
  *
- * Cada entrada describe el slide para:
+ * Cada entrada describe la diapositiva para:
  *  - Alt text accesible (lectores de pantalla)
  *  - Tooltip y caption visibles
  *  - Schema.org PresentationDigitalDocument
@@ -14,89 +15,89 @@
 import type { SlideMilc } from './presentacionMilc';
 
 export const presentacionNoRendir = {
-  titulo: 'No rendir la mirada',
+  titulo: 'No Rendir la Mirada',
   subtitulo:
-    'La herramienta no piensa por el estudiante: le presta capacidad · Presentación del Tomo IV de la Colección MILC',
+    'Inteligencia artificial, datos y soberanía tecnológica: usar la herramienta con criterio, autoría y cuidado · Presentación del Tomo IV de la Colección MILC, versión 2.0',
   autor: 'PhD. Alvaro Cardenas Orozco',
   institucion: 'I.E. Sor María Juliana · Cartago, Valle del Cauca',
   fecha: '2026',
   totalSlides: 12,
   archivoPdf: 'no-rendir-la-mirada.pdf',
-  duracionEstimada: '10-12 minutos',
+  duracionEstimada: '12-15 minutos',
   licencia: 'CC BY-SA 4.0',
 } as const;
 
 export const slidesNoRendir: readonly SlideMilc[] = [
   {
     numero: 1,
-    titulo: 'No rendir la mirada',
+    titulo: 'No Rendir la Mirada',
     descripcion:
-      'Portada. Tomo IV de la Colección MILC: «Inteligencia artificial, datos y soberanía tecnológica: usar la herramienta con criterio, autoría y cuidado». La herramienta más poderosa no debería pensar por nosotros: le presta capacidad, no la reemplaza. Dr. Alvaro Cardenas Orozco · I.E. Sor María Juliana.',
+      'Portada del Tomo IV de la Colección MILC, No Rendir la Mirada, en su versión 2.0, edición revisada de octubre de 2026. Es el tomo de la herramienta y pregunta con qué se investiga. Su autor es el Dr. Alvaro Cardenas Orozco, de la I.E. Sor María Juliana (Cartago, Valle del Cauca), y la obra circula en acceso abierto con licencia CC BY-SA 4.0.',
   },
   {
     numero: 2,
-    titulo: 'La ilusión del pensamiento',
+    titulo: 'Que suene bien no significa que sea verdad',
     descripcion:
-      'La IA no piensa, acierta: es un predictor de la siguiente palabra alimentado por estadísticas colosales. El esquema muestra cómo, tras la palabra «La», el modelo asigna probabilidades («herramienta» 82 %, «máquina» 14 %, «inteligencia» 4 %). El peligro de la alucinación: como no distingue lo que recuerda de lo que compone, inventa fuentes y datos con el mismo aplomo con que dice la verdad. El acierto es verificable para quien ya sabe; el invento es invisible para quien apenas aprende.',
+      'Capítulo 1, La herramienta que parece pensar. La respuesta fluida puede envolver un acierto o un error convincente. El libro no zanja la discusión filosófica sobre si estos sistemas piensan: «es una pregunta abierta; el deber de comprobar lo que se entrega no tiene que esperar a que alguien la resuelva». La exigencia para el aula es comprender y juzgar cada respuesta.',
   },
   {
     numero: 3,
-    titulo: 'El dato como huella inevitable',
+    titulo: 'El dato es la huella que dejas',
     descripcion:
-      'Las tres capas de la huella digital, dibujadas en proporción a su peso real. La deliberada es la capa más delgada: lo que el estudiante cree que deja (publicaciones, mensajes). La registrada es la capa media: el rastro de comportamiento pasivo (tiempo de lectura, clics, ubicación). La inferida es la más ancha: lo que los algoritmos deducen cruzando datos para tomar decisiones sobre nosotros. Todo dato digital es una huella, y la huella acumulada en manos ajenas es poder sobre ti.',
+      'Pintura del libro: unas manos fotografían con un celular las cajas dispuestas sobre una mesa. El capítulo 2 distingue tres huellas, sin medir volúmenes ni proporciones. Ese poder también puede repartirse: en EcoTIC (2025), los estudiantes midieron con micro:bit temperatura, luz y sonido de su entorno, y el dato dejó de ser una cifra ajena.',
   },
   {
     numero: 4,
-    titulo: 'Las cuatro heridas de la rendición',
+    titulo: 'Cuatro heridas del uso sin criterio',
     descripcion:
-      'Lo que la herramienta le hace al que aprende cuando lo sustituye en vez de acompañarlo. 1) Dependencia: la deuda cognitiva contraída al usar la IA como muleta en lugar de andamio; al retirar la máquina, la capacidad del estudiante cae. 2) Autoría rendida: el estudiante se borra y se vuelve invisible dentro de su propio trabajo. 3) Extracción: los datos personales y el comportamiento de aprendizaje convertidos en mercancía. 4) La brecha: la ilusión de que el acceso a internet resuelve el problema de la desigualdad.',
+      'Los cuatro capítulos de la Parte II. En la extracción, la escuela tiene deberes: la Ley 1581 de 2012 protege de manera especial los datos de los menores. En la brecha, la encuesta del DANE (2025) registra conexión en el 72,5 % de los hogares de cabeceras municipales y en el 41,9 % de los centros poblados y el rural disperso; el dato mide conexión del hogar, no acompañamiento.',
   },
   {
     numero: 5,
-    titulo: 'Anatomía de la brecha',
+    titulo: 'Andamio o muleta: importa el modo de uso',
     descripcion:
-      'No hay una brecha, hay tres encajadas una dentro de otra. Acceso: tener el dispositivo, la única que solemos medir. Acompañamiento: el diseño pedagógico del maestro y quien explique en casa. Representación: no aceptar el mundo promedio que impone la máquina. Un estudiante con el mejor dispositivo del salón sigue excluido si acepta pasivamente el mundo promedio que la herramienta le devuelve sin criterio propio.',
+      'Los resultados son de Bastani et al. (2025), un ensayo con cerca de mil estudiantes de secundaria de Turquía: un solo experimento en un contexto particular. Hay también evidencia favorable (Kestin et al., 2025; Deng et al., 2025). El libro añade la rampa, el apoyo que retira una barrera de acceso: «Un apoyo al que un estudiante tiene derecho no se califica nunca como autoría rendida.»',
   },
   {
     numero: 6,
-    titulo: 'Matriz de diagnóstico: el cambio de paradigma',
+    titulo: 'La ficha de declaración cabe en tres preguntas',
     descripcion:
-      'Dos maneras opuestas de relacionarse con la máquina. Como oráculo: entrega verdades indiscutibles, se consulta y se obedece, genera conclusiones finales; resultado, deuda cognitiva. Como mediación: es un instrumento que se interpone, exige verificación humana y genera borradores y materia prima; resultado, capacidad instalada. En el modelo MILC la inteligencia artificial es mediación, nunca oráculo.',
+      'Capítulo 8. La ficha acompaña cada trabajo y se llena en un minuto. No es un detector ni un formulario de vigilancia, y declarar no vuelve permitido un uso que la consigna excluyó. El libro advierte que los detectores automáticos evaluados cometieron errores: «una puntuación automática no se convierte en acusación; se examina el proceso, se escucha al estudiante y se respetan las reglas institucionales».',
   },
   {
     numero: 7,
-    titulo: 'Educar el criterio: la respuesta MILC',
+    titulo: 'Verificar se enseña como un oficio',
     descripcion:
-      'La arquitectura de la tercera parte del tomo: tres hábitos sostenidos por una postura. Declaración (hacer visible el proceso), Verificación (comprobar la verdad) y Autoría (explicar, decidir, responder) se apoyan sobre la Soberanía, que no es un cuarto acto de la misma serie sino el suelo desde el cual todo cobra sentido.',
+      'Capítulo 9. Walters y Wilder (2023) hallaron fabricadas el 55 % de las citas de un modelo y el 18 % de las de su versión más avanzada; son cifras de 2023, no una constante de la tecnología. Cuando no se puede comprobar, se declara la incertidumbre. El hábito tiene límites: «La verificación reduce errores; no garantiza seguridad absoluta.»',
   },
   {
     numero: 8,
-    titulo: 'Hábito 1 · La declaración',
+    titulo: 'La conversación de autoría cabe en tres preguntas',
     descripcion:
-      'Declarar el uso de IA no es confesar una falta; es firmar una autoría: hace el trabajo auditable y más valioso. Los grados de apoyo que conviene distinguir al declarar: formal (ortografía, formato, puntuación), comprensión (explicar conceptos para luego escribirlos con palabras propias), estructural (esquemas y orden de ideas) y contenido (borradores redactados que exigen corrección profunda).',
+      'Pintura del libro: unas manos arman un control con una placa electrónica. La conversación dura tres o cuatro minutos, sin público ni nota inmediata, y puede responderse por escrito o con apoyos: un silencio no prueba culpa. En HandSpeak (2026), María, de noveno, lideró un prototipo que reconoce el alfabeto dactilológico de la LSC; no la traduce, y su validación con la comunidad sorda sigue pendiente.',
   },
   {
     numero: 9,
-    titulo: 'Hábito 2 · Verificación y escepticismo estoico',
+    titulo: 'La pregunta es quién manda cuando la uso',
     descripcion:
-      'Suspender el juicio ante la fluidez: no conceder el asentimiento a una respuesta por el solo hecho de que suene segura y convincente. El esquema contrapone la respuesta fluida generada por la máquina con la fuente primaria que debe confrontarla. Trata cada afirmación fluida como una hipótesis que espera confirmación, no como una verdad ya ganada.',
+      'Pintura del libro: el territorio entra en la pantalla de un computador portátil. El capítulo 11 aclara que la soberanía no es un cuarto hábito, sino la postura que enmarca los otros tres: se forma y se conversa, pero no se califica. Las tres preguntas pueden entrar en cualquier clase. Quien aprovecha la herramienta sin ceder juicio, datos ni territorio es el Inforg Resiliente.',
   },
   {
     numero: 10,
-    titulo: 'Hábito 3 · Autoría y el Inforg Resiliente',
+    titulo: 'El criterio crece por grados',
     descripcion:
-      'El ideal antropológico del modelo no es huir de la tecnología, sino habitar la infoesfera sin disolverse en ella. El triángulo de la autoría: Explicar (entender el propio proceso de principio a fin), Decidir (saber qué se conserva y qué se descarta de la máquina) y Responder (dar la cara por el resultado, incluidos sus errores y sesgos).',
+      'Progresión del capítulo 12. El libro la ofrece como «una hipótesis de trabajo fundamentada en los marcos citados y en la experiencia de aula, no una receta probada». Para empezar no se necesita una cuenta por estudiante: la máquina se proyecta desde la del docente, el curso discute la respuesta y el registro se lleva en papel, según las condiciones de edad del servicio.',
   },
   {
     numero: 11,
-    titulo: 'La postura · Soberanía informacional situada',
+    titulo: 'Empezar con un grado, un hábito y una página',
     descripcion:
-      'Usar las herramientas sin arrodillarse: aprovechar la máquina sin ceder tres dominios fundamentales. Dueño del juicio: seguir siendo quien decide qué es verdad y qué tiene valor. Dueño de los datos: saber qué huella se produce, quién la recoge y decidir sobre ella. Dueño del territorio: pensar desde la propia exterioridad y saber local, sin dejarse imponer la mirada del centro global.',
+      'Cuatro instrumentos del manual, que se suman a la ficha de declaración. La rúbrica observa evidencias de una tarea: no produce automáticamente una nota ni acredita por sí sola una falta. El libro hace también la cuenta del tiempo y reconoce que «aplicado literalmente y a todo, este método no cabe en una jornada». Por eso propone empezar por lo mínimo y conversar por muestreo rotativo.',
   },
   {
     numero: 12,
-    titulo: 'Aplicación · El cuaderno de prompts',
+    titulo: 'Mirar la máquina de frente',
     descripcion:
-      'La herramienta de trazabilidad que evalúa el proceso y no solo el producto final, en tres columnas. 1) ¿Qué le pedí?: el prompt literal y sin adornos, porque pedir bien ya es pensar. 2) ¿Qué me devolvió?: el borrador, la sugerencia o la alucinación. 3) ¿Qué decidí yo?: el verdadero trabajo intelectual, qué conservé, qué borré, qué corregí y por qué. La herramienta puso la velocidad; el estudiante puso el criterio y la firma.',
+      'Cierre del Tomo IV. El libro termina con Emiliano, que se negó a que la máquina fuera una caja cerrada y se la explicó a sus compañeros. También dice lo que no alcanzó a probar: las Ventanas al Aula relatan prácticas reales, «pero sus interpretaciones pedagógicas no sustituyen una medición de resultados». La colección continúa en el Tomo V, El Lugar de Llegar a Ser.',
   },
-] as const;
+];

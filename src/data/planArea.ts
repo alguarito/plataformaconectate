@@ -9,6 +9,10 @@
  * valoración por completitud editorial.
  */
 
+import { cifrasPlataforma as cifras } from './cifrasPlataforma';
+
+const totalNucleo = cifras.guias + cifras.proyectos + cifras.examenes;
+
 export const planArea = {
   area: 'Tecnología e Informática',
   ano: 2026,
@@ -27,7 +31,8 @@ export const planArea = {
   pdf: 'plan-de-area-2026.pdf',
   paginas: 103,
 
-  // Recursos curriculares activos (277 piezas vivas)
+  // Recursos curriculares activos, contados en el build (cifrasPlataforma.ts).
+  // El PDF del plan conserva su inventario de septiembre de 2026: 277 piezas.
   //
   // El núcleo es obligatorio y cubre los grados 6° a 11°. Las ampliaciones son
   // espacios abiertos por interés, no por matrícula: implementan los dos ejes
@@ -35,18 +40,18 @@ export const planArea = {
   // habilidades socioemocionales— y la investigación escolar.
   recursos: {
     nucleo: {
-      guias: 180, // 30 × 6 grados
-      proyectos: 18, // 3 × 6 grados (entregable-céntrico MILC v3)
-      examenes: 18, // 3 × 6 grados (formal + banco práctica)
-      total: 216,
+      guias: cifras.guias, // 30 × 6 grados
+      proyectos: cifras.proyectos, // 3 × 6 grados (entregable-céntrico MILC v3)
+      examenes: cifras.examenes, // 3 × 6 grados (formal + banco práctica)
+      total: totalNucleo,
     },
     ampliaciones: {
-      territorioInterior: 39, // de 60 previstos (10 momentos × 6 grados)
-      semillero: 12, // de 20 previstos (5 líneas × 4 módulos)
-      bebras: 10,
-      total: 61,
+      territorioInterior: cifras.territorioInterior, // de 60 previstos (10 momentos × 6 grados)
+      semillero: cifras.semillero, // de 20 previstos (5 líneas × 4 módulos)
+      bebras: cifras.bebras,
+      total: cifras.totalPiezas - totalNucleo,
     },
-    total: 277,
+    total: cifras.totalPiezas,
   },
 };
 
@@ -76,7 +81,7 @@ export const ecosistemaFormativo: EspacioFormativo[] = [
     emoji: '📚',
     descripcion:
       'Las guías, proyectos y exámenes de los grados 6° a 11°, organizados en tres periodos por grado según la malla curricular.',
-    piezas: '216 piezas · 180 guías, 18 proyectos, 18 exámenes',
+    piezas: `${totalNucleo} piezas · ${cifras.guias} guías, ${cifras.proyectos} proyectos, ${cifras.examenes} exámenes`,
     ruta: '/grado-6',
     responde:
       'Los 4 componentes MEN y las 4 fases MILC, desplegados en la malla de cada grado.',
@@ -87,7 +92,7 @@ export const ecosistemaFormativo: EspacioFormativo[] = [
     emoji: '🧠',
     descripcion:
       'Programa de educación socioemocional con diez momentos por grado, anclados en saberes situados del territorio y de los pueblos originarios.',
-    piezas: '39 de 60 momentos · grados 8° y 9° completos',
+    piezas: `${cifras.territorioInterior} de 60 momentos · grados 8° a 11° completos`,
     ruta: '/explora/territorio-interior',
     responde:
       'El eje transversal de Habilidades Socioemocionales y los Lineamientos SEL del marco legal.',
@@ -98,7 +103,7 @@ export const ecosistemaFormativo: EspacioFormativo[] = [
     emoji: '🔬',
     descripcion:
       'Cinco líneas de investigación de cuatro módulos cada una, uno por fase MILC, abiertas a estudiantes de cualquier grado.',
-    piezas: '12 de 20 módulos · astronomía, robótica y algoritmia completas',
+    piezas: `${cifras.semillero} de 20 módulos · astronomía, robótica y algoritmia completas`,
     ruta: '/semillero',
     responde:
       'La fase de Praxis del modelo MILC llevada fuera del aula: investigación escolar con producto público.',
@@ -109,7 +114,7 @@ export const ecosistemaFormativo: EspacioFormativo[] = [
     emoji: '🦫',
     descripcion:
       'Desafíos internacionales de pensamiento computacional que se resuelven con lógica y patrones, sin escribir una línea de código.',
-    piezas: '10 guías de preparación',
+    piezas: `${cifras.bebras} guías de preparación`,
     ruta: '/explora/bebras',
     responde:
       'El eje transversal de Pensamiento Computacional y la meta 2026 de participación en Bebras.',

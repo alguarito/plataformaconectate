@@ -211,7 +211,8 @@ export function contarIndice(indice: ItemIndice[]): TotalesIndice {
     anclajes: 0,
   };
   for (const i of indice) {
-    if (i.tipo === 'guia') t.guias++;
+    // Las sesiones de cierre (la 11) se pueden buscar, pero no se cuentan como guías.
+    if (i.tipo === 'guia') t.guias += (i.sesion ?? 0) > 10 ? 0 : 1;
     else if (i.tipo === 'proyecto') t.proyectos++;
     else if (i.tipo === 'examen') t.examenes++;
     else if (i.tipo === 'concepto') t.conceptos++;

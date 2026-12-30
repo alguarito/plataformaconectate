@@ -32,11 +32,13 @@ function piezasEn(carpeta: string): number {
   return readdirSync(path.join(raiz, carpeta)).filter((f) => f.endsWith('.yaml') && !f.startsWith('_')).length;
 }
 
-/** Guías de grado: suma de las carpetas numéricas de content/guias/. */
-function guiasDeGrado(): number {
-  return readdirSync(path.join(raiz, 'content/guias'), { withFileTypes: true })
-    .filter((d) => d.isDirectory() && /^\d+$/.test(d.name))
-    .reduce((total, d) => total + piezasEn(`content/guias/${d.name}`), 0);
+/** Guías de cada grado: las carpetas numéricas de content/guias/. */
+function guiasDeCadaGrado(): Record<number, number> {
+  return Object.fromEntries(
+    readdirSync(path.join(raiz, 'content/guias'), { withFileTypes: true })
+      .filter((d) => d.isDirectory() && /^\d+$/.test(d.name))
+      .map((d) => [Number(d.name), piezasEn(`content/guias/${d.name}`)]),
+  );
 }
 
 /** PDF servidos: recorre public/ completo. */
@@ -66,7 +68,8 @@ function anclasDelBanco(): number {
   return n;
 }
 
-const guias = comprobar('guías', guiasDeGrado());
+const guiasPorGrado = guiasDeCadaGrado();
+const guias = comprobar('guías', Object.values(guiasPorGrado).reduce((a, b) => a + b, 0));
 const proyectos = comprobar('proyectos', piezasEn('content/proyectos'));
 const examenes = comprobar('exámenes', piezasEn('content/examenes'));
 const territorioInterior = comprobar('Territorio Interior', piezasEn('content/guias/territorio-interior'));
@@ -75,6 +78,8 @@ const bebras = comprobar('Bebras', piezasEn('content/guias/bebras'));
 
 export const cifrasPlataforma = {
   guias,
+  /** Guías por grado, sin las sesiones de cierre (la 11 de 6.º y de 8.º, periodo 3). */
+  guiasPorGrado,
   proyectos,
   examenes,
   territorioInterior,
